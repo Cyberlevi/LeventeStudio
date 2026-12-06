@@ -15,3 +15,7 @@
 Public sources: https://lakaspipa.hu/ and https://www.facebook.com/lakaspipa/ . Implementation facts and initial functional checks were cross-checked against the current LakásPipa measurement handoff dated 2026-12-06 and the completed Facebook package. The 24 campaign items are described as prepared content, partly published/scheduled/draft; no claim that all 24 are live or scheduled. No paid campaign, client-growth, revenue or conversion-rate claim is made.
 
 The existing inquiry endpoint, analytics setup and credentials are unchanged.
+
+## Existing showcase preservation
+
+The external screenshot service timed out during validation. Its original fallback would replace genuine tablet/mobile captures with a generic desktop image. The twelve existing production viewport images were therefore preserved in `assets/showcase-responsive/` before the production switch, validated against their exact expected dimensions (1440×930, 834×1194, 390×844), and used by the fallback after aspect-ratio validation. The original last-resort base asset remains available. An offline run of the actual capture script verifies that all twelve saved snapshots are copied byte-for-byte when the remote service fails.

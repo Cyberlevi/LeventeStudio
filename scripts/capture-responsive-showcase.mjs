@@ -1,4 +1,4 @@
-import { copyFile, mkdir, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
 const outputDir = join(process.cwd(), 'public', 'projects', 'responsive');
@@ -158,8 +158,22 @@ async function capture(project, viewport) {
 }
 
 async function writeFallback(project, viewport, error) {
-  const sourcePath = join(process.cwd(), 'public', 'projects', `showcase-${project.id}.webp`);
+  const preservedPath = join(process.cwd(), 'assets', 'showcase-responsive', `${project.id}-${viewport.name}.webp`);
   const outputPath = join(outputDir, `${project.id}-${viewport.name}.webp`);
+
+  try {
+    const image = await readFile(preservedPath);
+    assertViewport(image, viewport);
+    await writeFile(outputPath, image);
+    console.warn(
+      `[responsive-showcase] ${project.id} ${viewport.name}: preserving verified viewport snapshot (${error || 'capture unavailable'})`,
+    );
+    return;
+  } catch (preservedError) {
+    console.warn(`[responsive-showcase] preserved snapshot unavailable: ${preservedError.message}`);
+  }
+
+  const sourcePath = join(process.cwd(), 'public', 'projects', `showcase-${project.id}.webp`);
   await copyFile(sourcePath, outputPath);
   console.warn(
     `[responsive-showcase] ${project.id} ${viewport.name}: using local fallback (${error || 'capture unavailable'})`,
