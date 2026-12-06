@@ -31,38 +31,38 @@ export default function Hero2026() {
               <strong>01</strong>
             </div>
             <a
-              href="/esettanulmanyok/klimatisztak/"
+              href="/esettanulmanyok/lakaspipa/"
               className="award-hero__case-card group relative block overflow-hidden border border-white/15 bg-graphite-900 shadow-2xl shadow-black/40"
-              aria-label="KlímaTiszták projektbemutatás"
+              aria-label="LakásPipa – arculat és weboldal projektbemutató"
             >
               <div className="award-hero__case-top" aria-hidden="true">
                 <span><i /> ÉLŐ PROJEKT</span>
-                <span>RESPONSIVE / SYSTEM</span>
+                <span>ARCULAT / WEB / KÖZÖSSÉG</span>
               </div>
               <img
-                src="/projects/responsive/klimatisztak-desktop.webp?v=20260923-8"
-                width="512"
-                height="384"
+                src="/projects/lakaspipa/facebook-cover.webp"
+                width="1702"
+                height="630"
                 sizes="(min-width: 1024px) 52vw, 100vw"
-                alt="A KlímaTiszták weboldal desktop, tablet és mobil bemutatója"
+                alt="LakásPipa arculat: Apró javítások. Végre kipipálva."
                 fetchPriority="high"
                 loading="eager"
                 decoding="async"
-                className="aspect-[4/3] w-full object-cover object-center transition-transform duration-700 group-hover:scale-[1.018] motion-reduce:transform-none motion-reduce:transition-none"
+                className="aspect-[4/3] w-full bg-[#f7f6f1] object-contain object-center transition-transform duration-700 group-hover:scale-[1.018] motion-reduce:transform-none motion-reduce:transition-none"
               />
               <div className="award-hero__case-scan" aria-hidden="true" />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-black/10" aria-hidden="true" />
               <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4 sm:bottom-5 sm:left-5 sm:right-5">
                 <div className="rounded-xl border border-white/15 bg-graphite-950/75 px-4 py-3 text-white backdrop-blur-md">
                   <p className="text-[9px] uppercase tracking-[.18em] text-signal-300">LS / CASE 01</p>
-                  <p className="mt-1 text-sm font-medium">KlímaTiszták · saját digitális projekt</p>
+                  <p className="mt-1 text-sm font-medium">LakásPipa · a márkától az ajánlatkérésig</p>
                 </div>
                 <span className="hidden rounded-full border border-white/15 bg-black/40 px-3 py-1.5 text-[9px] uppercase tracking-[.16em] text-white/80 backdrop-blur sm:inline-flex">
-                  Desktop · Tablet · Mobil
+                  Új saját projekt · 2026
                 </span>
               </div>
             </a>
-            <div className="award-hero__case-footer mt-5 flex items-center justify-between gap-4 text-xs text-ivory-400"><span><a href="https://klimatisztak.hu/" target="_blank" rel="noopener noreferrer" className="hover:text-signal-300">KlímaTiszták · éles weboldal ↗</a></span><a href="#lab" className="inline-flex items-center gap-2 text-signal-300 hover:underline">Mind a négy munka <ArrowDown size={14} aria-hidden="true" /></a></div>
+            <div className="award-hero__case-footer mt-5 flex items-center justify-between gap-4 text-xs text-ivory-400"><span><a href="https://lakaspipa.hu/" target="_blank" rel="noopener noreferrer" className="hover:text-signal-300">LakásPipa · éles weboldal</a></span><a href="#lab" className="inline-flex items-center gap-2 text-signal-300 hover:underline">Mind az öt munka</a></div>
           </div>
         </div>
         <div className="award-hero__foot mt-14 flex flex-col gap-5 border-t border-white/10 pt-6 sm:flex-row sm:items-center sm:justify-between">

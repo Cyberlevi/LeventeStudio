@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HeaderAstro from '../../components/HeaderAstro.astro';
+import Footer from '../../components/Footer';
+const asset = '/projects/lakaspipa/';
+const pageUrl = 'https://leventestudio.app/esettanulmanyok/lakaspipa/';
+const description = 'A LakásPipa induló márkája: név, logó, arculat, weboldal, fotós ajánlatkérés és Facebook-megjelenés. Saját projekt a Levente Studio műhelyéből.';
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'Article', headline: 'LakásPipa – a márkától az ajánlatkérésig', description,
+      author: { '@type': 'Person', name: 'Tarnóczi Levente', url: 'https://leventestudio.app/rolam/' },
+      publisher: { '@type': 'Organization', name: 'Levente Studio', url: 'https://leventestudio.app/' },
+      datePublished: '2026-12-06', dateModified: '2026-12-06', inLanguage: 'hu-HU',
+      mainEntityOfPage: pageUrl, image: 'https://leventestudio.app/og-lakaspipa-2026.png',
+      about: { '@type': 'Brand', name: 'LakásPipa', url: 'https://lakaspipa.hu/' } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Levente Studio', item: 'https://leventestudio.app/' },
+      { '@type': 'ListItem', position: 2, name: 'Munkáink', item: 'https://leventestudio.app/esettanulmanyok/' },
+      { '@type': 'ListItem', position: 3, name: 'LakásPipa', item: pageUrl },
+    ] },
+  ],
+};
+const scope = [
+  ['Márka', 'Név, alapüzenet, hangvétel'],
+  ['Arculat', 'Logó, színek, tipográfia, grafikák'],
+  ['Weboldal', 'Szolgáltatási oldalak, fotós ajánlatkérés'],
+  ['Indulás', 'Keresési alapok, mérés, Facebook'],
+];
+const colors = [
+  { name: 'Tintasötét', hex: '#172F3A', text: '#fffdf8' },
+  { name: 'Terrakotta', hex: '#B64125', text: '#fffdf8' },
+  { name: 'Zsálya', hex: '#E4E9DE', text: '#172f3a' },
+  { name: 'Törtfehér', hex: '#FFFDF8', text: '#172f3a' },
+];
+const flow = [
+  ['Megmutatod.', 'A feladat kiválasztása, néhány fotó és rövid leírás.'],
+  ['Egyeztetjük.', 'Személyes átnézés, szükség esetén pontosítás, majd írásos ajánlat.'],
+  ['Kipipáljuk.', 'Az elfogadott ajánlat után időpont-egyeztetés és kivitelezés.'],
+];
+---
+<BaseLayout title="LakásPipa – arculat és weboldal | Levente Studio" description={description} canonical="/esettanulmanyok/lakaspipa/" ogType="article" ogImage="/og-lakaspipa-2026.png" ogImageAlt="LakásPipa – arculat, weboldal és fotós ajánlatkérés a Levente Studio műhelyéből" articlePublishedTime="2026-12-06" articleModifiedTime="2026-12-06" structuredData={structuredData}>
+  <HeaderAstro />
+  <main id="main-content" class="lp-case">
+    <header class="case-intro">
+      <div class="case-wrap">
+        <nav aria-label="Morzsamenü" class="case-breadcrumb"><a href="/esettanulmanyok/">Munkáink</a><span aria-hidden="true">/</span><span>LakásPipa</span></nav>
+        <div class="case-heading">
+          <div><p class="case-kicker">Levente Studio · saját márka · 2026</p><h1>LakásPipa<span>A márkától az<br />ajánlatkérésig.</span></h1></div>
+          <div class="case-summary"><p>Egy budapesti lakásszerviz induló megjelenése. Felismerhető név, következetes arculat és egy egyszerű ötlet: <strong>fotózd le, beárazzuk.</strong></p><a class="case-link" href="https://lakaspipa.hu/" target="_blank" rel="noopener noreferrer">Élő weboldal megnyitása</a></div>
+        </div>
+        <dl class="case-scope">{scope.map(([title, detail]) => <div><dt>{title}</dt><dd>{detail}</dd></div>)}</dl>
+      </div>
+    </header>
+
+    <section class="brand-cover" aria-label="LakásPipa márkamegjelenés">
+      <div class="case-wrap"><img src={`${asset}facebook-cover.webp`} width="1702" height="630" alt="LakásPipa márkajel és főüzenet: Apró javítások. Végre kipipálva. Fotózd le, beárazzuk." fetchpriority="high" loading="eager" /></div>
+    </section>
+
+    <section class="case-section case-light">
+      <div class="case-wrap case-story">
+        <p class="case-kicker">A kiindulópont</p>
+        <div><h2>A kisebb munkáknak is<br /><em>jár a figyelem.</em></h2><p>Egy csöpögő csap, egy felszereletlen karnis vagy egy régóta várakozó polc önmagában apróság. Szakembert találni hozzá, elmagyarázni a feladatot és tisztázni az árat mégis sok egyeztetést jelenthet.</p><p>A LakásPipát erre a helyzetre építettük. A márka feladata már az első találkozáskor érthető: kisebb otthoni javítások Budapesten, személyesen átnézett fotókkal és előre egyeztetett feladatokkal.</p><div class="case-principle">Az arculat központi gondolata: <strong>a megkönnyebbülés, amikor valami végre elkészül.</strong></div></div>
+      </div>
+    </section>
+
+    <section class="case-section identity-section" aria-labelledby="identity-title">
+      <div class="case-wrap">
+        <div class="section-heading"><div><p class="case-kicker">Márka és arculat</p><h2 id="identity-title">Egy pipa.<br /><em>Több jelentés.</em></h2></div><p>A nyitott keret egyszerre idéz meg egy helyiséget és egy fotó keretét. A pipa az elvégzett feladatra utal. Ugyanez a gondolat köti össze a nevet, a logót és az ajánlatkérés menetét.</p></div>
+        <div class="identity-grid">
+          <div class="wordmark-board"><img src={`${asset}logo.svg`} width="252" height="64" alt="A LakásPipa eredeti szójele és keretbe foglalt pipája" loading="lazy" /><p>Név és szójel</p></div>
+          <div class="symbol-board"><svg viewBox="0 0 64 64" role="img" aria-label="Nyitott helyiség- és fotókeret, az elvégzett munka pipájával"><path d="M8 8H34V16H16V48H48V38H56V56H8Z" fill="#fffdf8"/><path d="M25 25L33 33L52 12L58 18L33 45L19 31Z" fill="#e69a7f"/></svg><p>A márkajel önállóan</p></div>
+        </div>
+        <div class="palette">{colors.map(color => <div style={{backgroundColor: color.hex, color: color.text}}><strong>{color.name}</strong><span>{color.hex}</span></div>)}</div>
+        <div class="type-story"><div><p class="case-kicker">Tipográfia · Manrope</p><p class="type-sample">Otthonos.<br /><span>Határozott.</span><br />Könnyen érthető.</p></div><div><h3>Barátságos, hétköznapi nyelv.</h3><p>A tintasötét alap és a terrakotta kiemelés határozott keretet ad. A világos felületek és a zsálya árnyalatai otthonosabbá teszik a megjelenést. A Manrope betűcsalád a logótól a weboldalig összetartja a felületeket.</p><p>A szövegek konkrét feladatokról beszélnek: csapcsere, karnisfelszerelés, több apróság egy címen. Rövid mondatokkal és világos következő lépéssel.</p></div></div>
+      </div>
+    </section>
+
+    <section class="case-section web-section" aria-labelledby="web-title">
+      <div class="case-wrap">
+        <div class="section-heading"><div><p class="case-kicker">Digitális megjelenés</p><h2 id="web-title">A márka,<br /><em>használat közben.</em></h2></div><p>A weboldal végigvezeti az érdeklődőt a feladattól az ajánlatkérésig. Külön szolgáltatási oldalak, fotózási útmutatók és érthető árkommunikáció segítik az előkészítést.</p></div>
+        <figure class="desktop-preview"><div class="browser-bar"><span aria-hidden="true">● ● ●</span><span>lakaspipa.hu</span></div><img src={`${asset}desktop.webp`} width="1920" height="927" alt="A LakásPipa éles főoldalának asztali nézete, terrakotta ajánlatkérő gombbal és saját otthoni illusztrációval" loading="lazy" /><figcaption>Az éles főoldal · 2026. december 6.</figcaption></figure>
+        <div class="responsive-story"><div><h3>A következő lépés<br />kis képernyőn is egyértelmű.</h3><p>A szolgáltatások választása, a fotók előkészítése és az ajánlatkérés egymásra épül. A rövid magyarázatokból az is kiderül, milyen fotó segít, ki nézi át a kérést és mikor történik az időpont-egyeztetés.</p><a class="case-link" href="https://lakaspipa.hu/ajanlat-menete/" target="_blank" rel="noopener noreferrer">Az ajánlatkérési folyamat az élő oldalon</a></div><div class="device-pair"><figure class="tablet-preview"><img src={`${asset}tablet.webp`} width="834" height="1194" alt="A LakásPipa főoldala tableten" loading="lazy" /></figure><figure class="mobile-preview"><img src={`${asset}mobile.webp`} width="390" height="844" alt="A LakásPipa mobil főoldala a fotós ajánlatkérés gombjával" loading="lazy" /></figure></div></div>
+      </div>
+    </section>
+
+    <section class="case-section case-light" aria-labelledby="journey-title">
+      <div class="case-wrap"><div class="section-heading"><div><p class="case-kicker">Ügyfélút</p><h2 id="journey-title">A fotótól a<br /><em>kipipált feladatig.</em></h2></div><p>Az ajánlatkérő három lépésben gyűjti össze az adatokat. A fotó az előkészítést segíti; az ajánlatot ember állítja össze. A felület ezt a különbséget is világosan közli.</p></div><div class="journey-grid">{flow.map(([title, body]) => <article><span aria-hidden="true" class="journey-check">✓</span><h3>{title}</h3><p>{body}</p></article>)}</div><div class="delivery-note"><h3>A háttérben is összeáll a folyamat.</h3><p>A beküldött kérés a belső nyilvántartásba kerül, e-mail-értesítéssel. A saját éles tesztben az ajánlatkérés rögzítése és az értesítés megérkezése is igazolt.</p></div></div>
+    </section>
+
+    <section class="case-section social-section" aria-labelledby="social-title">
+      <div class="case-wrap"><div class="section-heading"><div><p class="case-kicker">Közösségi megjelenés</p><h2 id="social-title">Ugyanaz a márka.<br /><em>Minden találkozásnál.</em></h2></div><p>A profiljel, a borító és a bejegyzések ugyanarra a vizuális rendszerre épülnek. A tartalmak az otthoni feladatok előkészítésében segítenek, és a weboldalra vezetik az érdeklődőt.</p></div><div class="social-grid">{[['social-photo', 'Fotózási útmutató: Közelről és távolabbról.'], ['social-quote', 'Árkommunikáció: Tudd, mire mondasz igent.'], ['social-tasks', 'Szolgáltatási üzenet: Egy lakás. Több kipipált apróság.']].map(([file, alt]) => <figure><img src={`${asset}${file}.webp`} width="1080" height="1350" alt={alt} loading="lazy" /></figure>)}</div><div class="social-footer"><p>24 elkészített kampánytétel · egységes szöveg- és képi világgal.<br /><span>A projekt indulásakor részben közzétéve, részben időzítve vagy piszkozatként előkészítve.</span></p><a class="case-link" href="https://www.facebook.com/lakaspipa/" target="_blank" rel="noopener noreferrer">LakásPipa a Facebookon</a></div></div>
+    </section>
+
+    <section class="case-section launch-section" aria-labelledby="launch-title">
+      <div class="case-wrap case-story"><div><p class="case-kicker">Indulás és visszamérés</p><h2 id="launch-title">Az alapok<br /><em>élesben is működnek.</em></h2></div><div><div class="launch-item"><h3>Kereshető felépítés</h3><p>Önálló szolgáltatási oldalak, tudástár, webhelytérkép és hitelesített Search Console-tulajdon készíti elő a keresőből érkező érdeklődőket.</p></div><div class="launch-item"><h3>Ellenőrzött ajánlatkérési esemény</h3><p>A saját tesztben a sikeres beküldés egyetlen fő konverzióként jelent meg a GA4-ben. A mérés az űrlap lépéseit is követi, személyes űrlapadatok továbbítása nélkül.</p></div><div class="launch-item"><h3>Választható mérés</h3><p>A statisztika és a használatelemzés külön engedélyezhető. A GA4 és a Clarity csak a megfelelő hozzájárulás után indul.</p></div><p class="launch-status">Induló saját projekt, 2026. december. A bemutató az elkészült arculatot és az ellenőrzött működést mutatja; üzleti eredmények később, valós ügyféladatok alapján értékelhetők.</p></div></div>
+    </section>
+
+    <section class="case-cta"><div class="case-wrap"><p class="case-kicker">A te vállalkozásod következik?</p><h2>Legyen a megjelenésed<br /><em>egyben a működéseddel.</em></h2><p>Arculat, weboldal és ajánlatkérés, a szolgáltatásodhoz igazítva.</p><div class="cta-links"><a href="/kapcsolat/?projekt=lakaspipa#diagnosztika" data-track-cta="LakásPipa jellegű projektet szeretnék" data-track-location="lakaspipa_case_bottom" class="case-button">Beszéljünk a projektedről</a><a href="/esettanulmanyok/" class="case-link">További munkák</a></div></div></section>
+  </main>
+  <Footer />
+</BaseLayout>
+<style>
+@font-face{font-family:LakaspipaManrope;src:url('/projects/lakaspipa/manrope.woff2') format('woff2');font-weight:200 800;font-display:swap}
+.lp-case{--lp-ink:#172f3a;--lp-rust:#b64125;--lp-sage:#e4e9de;--lp-paper:#fffdf8;color:var(--lp-ink);background:var(--lp-paper);font-family:LakaspipaManrope,Inter,sans-serif;line-height:1.65}
+.case-wrap{width:min(1280px,calc(100% - 80px));margin-inline:auto}.case-intro{background:#0b0d0c;color:#fffdf8;padding:145px 0 0}.case-breadcrumb{display:flex;gap:14px;font-size:.875rem;color:#c5c7c1;margin-bottom:62px}.case-breadcrumb a:hover{color:#d8ff78}.case-heading{display:grid;grid-template-columns:1.2fr .8fr;gap:72px;align-items:end}.case-kicker{font-size:.875rem;letter-spacing:.13em;text-transform:uppercase;font-weight:650;margin:0 0 24px}.case-intro .case-kicker{color:#c6d3ac}.case-heading h1{font-size:clamp(3.2rem,7.8vw,7.4rem);font-weight:650;letter-spacing:-.065em;line-height:1.02;margin:0}.case-heading h1 span{display:block;font-size:.55em;line-height:1.13;font-weight:400;letter-spacing:-.045em;margin-top:22px;color:#d9ded1}.case-summary p{font-size:1.15rem;color:#c5c7c1;margin:0 0 24px}.case-summary strong{color:#fffdf8}.case-link{display:inline-flex;align-items:center;min-height:44px;font-size:.9375rem;font-weight:650;text-decoration:underline;text-underline-offset:6px;max-width:100%}.case-link:hover{color:var(--lp-rust)}.case-intro .case-link:hover{color:#d8ff78}.case-scope{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding:34px 0 40px;border-top:1px solid #ffffff26;margin-top:62px}.case-scope dt{font-size:.875rem;color:#aab39c;margin-bottom:9px}.case-scope dd{font-size:.9375rem;margin:0;color:#eeeee6}.brand-cover{background:#f7f6f1;padding:44px 0}.brand-cover img{display:block;width:100%;height:auto}.case-section{padding:112px 0}.case-section h2,.case-cta h2{font-size:clamp(2.4rem,4.7vw,4.4rem);line-height:1.08;letter-spacing:-.055em;font-weight:550;margin:0 0 30px}.case-section h2 em,.case-cta h2 em{font-style:normal;color:var(--lp-rust)}.case-section h3{font-size:1.45rem;line-height:1.3;letter-spacing:-.035em;font-weight:650;margin:0 0 18px}.case-section p{font-size:1.0625rem;margin:0 0 20px;max-width:64ch}.case-section .case-kicker{font-size:.875rem;margin-bottom:24px}.case-story{display:grid;grid-template-columns:.75fr 1.25fr;gap:80px}.case-light{background:var(--lp-paper)}.case-principle{margin-top:32px;padding:24px 0 0;border-top:1px solid #172f3a30;font-size:1.125rem}.case-principle strong{display:block;margin-top:6px}.identity-section{background:#eeeee6}.section-heading{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:end;margin-bottom:50px}.section-heading>p{margin:0 0 30px;color:#3e535b}.identity-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:20px}.wordmark-board,.symbol-board{display:flex;min-height:330px;flex-direction:column;align-items:center;justify-content:center;position:relative;padding:50px 35px;background:var(--lp-paper)}.wordmark-board img{width:min(100%,480px);height:auto}.wordmark-board p,.symbol-board p{position:absolute;bottom:15px;left:25px;font-size:.875rem;margin:0;color:#52636b}.symbol-board{background:var(--lp-ink)}.symbol-board svg{width:150px;height:150px}.symbol-board p{color:#fffdf8c4}.palette{display:grid;grid-template-columns:repeat(4,1fr);margin-top:20px}.palette>div{min-height:164px;padding:26px;display:flex;flex-direction:column;justify-content:end;gap:5px}.palette strong{font-size:1rem}.palette span{font-size:.875rem;font-variant-numeric:tabular-nums}.type-story{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;margin-top:76px;padding-top:50px;border-top:1px solid #172f3a30}.type-story .type-sample{font-size:clamp(2.3rem,4vw,3.8rem);line-height:1.17;letter-spacing:-.05em;font-weight:650}.type-sample span{color:var(--lp-rust)}.web-section{background:#dce3db}.desktop-preview{padding:0;margin:0}.browser-bar{display:flex;justify-content:space-between;padding:14px 22px;background:var(--lp-ink);color:#fffdf8;font-size:.875rem;border-radius:12px 12px 0 0}.browser-bar>span:first-child{letter-spacing:5px;color:#96aaa9}.desktop-preview>img{display:block;width:100%;height:auto;box-shadow:0 20px 50px #172f3a1c}.desktop-preview figcaption{font-size:.875rem;margin-top:16px;color:#40565e}.responsive-story{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:80px;margin-top:80px}.responsive-story h3{font-size:clamp(1.7rem,2.7vw,2.6rem)}.device-pair{position:relative;display:flex;align-items:end;justify-content:center;padding-bottom:24px}.tablet-preview{width:70%;margin:0;background:var(--lp-ink);padding:10px;border-radius:24px;box-shadow:0 25px 45px #172f3a26}.tablet-preview img{display:block;border-radius:14px;width:100%;height:auto}.mobile-preview{width:32%;margin:0 0 -24px -8%;background:var(--lp-ink);padding:6px;border-radius:24px;box-shadow:0 20px 40px #172f3a40;z-index:1}.mobile-preview img{width:100%;height:auto;border-radius:18px;display:block}.journey-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}.journey-grid article{border-top:2px solid #172f3a;padding:28px 0 10px}.journey-check{font-size:2rem;color:var(--lp-rust);display:block;margin-bottom:22px}.journey-grid h3{font-size:1.7rem}.delivery-note{margin-top:40px;padding:32px;background:var(--lp-sage);display:grid;grid-template-columns:.8fr 1.2fr;gap:45px}.delivery-note h3,.delivery-note p{margin:0}.social-section{background:#172f3a;color:#fffdf8}.social-section h2 em{color:#e69a7f}.social-section .section-heading>p{color:#d2ddd9}.social-section .case-kicker{color:#c3d0c3}.social-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.social-grid figure{margin:0}.social-grid img{display:block;width:100%;height:auto}.social-footer{display:flex;justify-content:space-between;align-items:start;gap:40px;margin-top:32px}.social-footer p{font-size:1rem}.social-footer span{display:block;font-size:.875rem;color:#c6d3ce;margin-top:10px;max-width:65ch}.social-footer .case-link{white-space:nowrap}.social-footer .case-link:hover{color:#e69a7f}.launch-section{background:#f7f6f1}.launch-item{padding:0 0 20px;margin-bottom:26px;border-bottom:1px solid #172f3a25}.launch-item h3{font-size:1.25rem}.launch-section .launch-status{font-size:.9375rem;color:#465b62}.case-cta{padding:100px 0;background:#e4e9de}.case-cta h2{margin-bottom:24px}.case-cta>div>p:not(.case-kicker){font-size:1.125rem}.cta-links{display:flex;align-items:center;gap:32px;margin-top:32px;flex-wrap:wrap}.case-button{display:inline-flex;min-height:54px;padding:15px 26px;background:#172f3a;color:#fffdf8;font-weight:650;border-radius:6px}.case-button:hover{background:#b64125}.lp-case a:focus-visible{outline:3px solid #b64125;outline-offset:6px}.case-intro a:focus-visible,.social-section a:focus-visible{outline-color:#e4e9de}
+@media(max-width:900px){.case-wrap{width:calc(100% - 48px)}.case-heading,.section-heading,.case-story,.type-story,.responsive-story{gap:36px}.case-scope{grid-template-columns:repeat(2,1fr)}.case-section{padding:76px 0}.case-heading{grid-template-columns:1.1fr .9fr}.case-summary p{font-size:1rem}.case-story{grid-template-columns:.65fr 1.35fr}.case-scope dd{font-size:.875rem}.identity-grid{grid-template-columns:1.2fr 1fr}.wordmark-board,.symbol-board{min-height:250px;padding:30px 24px}.palette>div{padding:20px 16px}.delivery-note{gap:24px}.social-grid{gap:14px}.social-footer{display:block}}
+@media(max-width:640px){.case-wrap{width:calc(100% - 40px)}.case-intro{padding-top:112px}.case-breadcrumb{margin-bottom:38px}.case-heading,.case-story,.section-heading,.type-story,.responsive-story,.delivery-note{grid-template-columns:1fr;gap:22px}.case-heading h1{font-size:3.5rem}.case-heading h1 span{font-size:.66em}.case-summary{margin-top:16px}.case-scope{margin-top:38px;gap:24px 20px;padding-bottom:30px}.case-scope dt{margin-bottom:5px}.brand-cover{padding:24px 0}.brand-cover .case-wrap{width:100%}.case-section{padding:60px 0}.case-section h2,.case-cta h2{font-size:2.65rem;margin-bottom:22px}.case-section p{font-size:1rem}.case-section .case-kicker{font-size:.875rem;margin-bottom:16px}.section-heading{margin-bottom:26px}.section-heading>p{margin-bottom:0}.identity-grid{grid-template-columns:1fr;gap:14px}.wordmark-board{min-height:230px}.symbol-board{min-height:230px}.symbol-board svg{width:120px;height:120px}.palette{grid-template-columns:repeat(2,1fr);margin-top:14px}.palette>div{min-height:140px;padding:20px}.type-story{margin-top:38px;padding-top:32px}.type-story .type-sample{font-size:2.5rem}.responsive-story{margin-top:48px;gap:35px}.browser-bar{padding:12px 14px}.journey-grid{grid-template-columns:1fr;gap:16px}.journey-grid article{padding-top:22px}.journey-check{display:inline-block;margin-bottom:12px}.journey-grid h3{font-size:1.6rem}.delivery-note{padding:24px;margin-top:22px}.social-grid{grid-template-columns:1fr;gap:20px;max-width:380px;margin-inline:auto}.social-footer{margin-top:28px}.social-footer .case-link{white-space:normal}.case-cta{padding:64px 0}.case-cta h2{font-size:2.5rem}.cta-links{gap:20px}.case-button{width:100%;justify-content:center}}
+</style>

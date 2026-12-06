@@ -40,6 +40,11 @@ export function findOffer(value: string | null | undefined) {
 }
 
 export const referenceProjects = [
+  { id: 'lakaspipa', name: 'LakásPipa', category: 'Lakásszerviz · saját márka',
+    description: 'Egy új szolgáltatói márka a névtől és az arculattól a fotós ajánlatkérésig.',
+    detail: 'Egységes vizuális megjelenés, mobilra tervezett weboldal, ajánlatkérési folyamat és Facebook-indulás.',
+    image: '/projects/lakaspipa/desktop.webp', tabletImage: '/projects/lakaspipa/tablet.webp', mobileImage: '/projects/lakaspipa/mobile.webp', liveUrl: 'https://lakaspipa.hu/',
+    href: '/esettanulmanyok/lakaspipa/' },
   { id: 'klimatisztak', name: 'KlímaTiszták', category: 'Klímatisztítás · saját digitális projekt',
     description: 'Kalkulátorral támogatott szolgáltatási oldal, világos ajánlatkérési úttal és mobilra tervezett folyamattal.',
     detail: 'A projekt azt mutatja meg, hogyan lehet a szolgáltatásválasztást, az árazási logikát és a kapcsolatfelvételt egyetlen ügyfélútba rendezni.',

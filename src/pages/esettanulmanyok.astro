@@ -7,6 +7,7 @@ import MobileStickyBar from '../components/MobileStickyBar';
 import SubpageHero from '../components/SubpageHero.astro';
 
 const projects = [
+  { category: 'Lakásszerviz · saját márka', title: 'LakásPipa', subtitle: 'Márka + arculat + web + közösség', description: 'Egy budapesti lakásszerviz teljes induló megjelenése. A név, a pipa motívum és a fotós ajánlatkérés egyetlen, következetes márkaélménnyé áll össze.', href: '/esettanulmanyok/lakaspipa/', tags: ['arculattervezés', 'weboldal', 'fotós ajánlatkérés'], code: '05', image: '/projects/lakaspipa/facebook-cover.webp' },
   { category: 'Klímatisztítás', title: 'KlímaTiszták', subtitle: 'Kalkulátor + árazás + ajánlatkérés', description: 'Mobilra tervezett szolgáltatási ügyfélút, ahol a kalkulátor, az árkommunikáció és az ajánlatkérés egyetlen folyamatba rendeződik.', href: '/esettanulmanyok/klimatisztak/', tags: ['Astro', 'calculator', 'CRO'], code: '01' },
   { category: 'Klímatechnika', title: 'Klima18ker', subtitle: 'Web + SEO + technikai optimalizálás', description: 'Egy helyi klímaszolgáltatás digitális jelenlétének gyorsítása, keresőbarát struktúrája és mérhetőbb működése.', href: '/esettanulmanyok/klima18ker-weboldal-audit/', tags: ['SEO', 'performance', 'local service'], code: '02' },
   { category: 'Építőipari szolgáltatás', title: 'FuratMester', subtitle: 'Landing + Google Ads + leadmérés', description: 'Speciális faláttörési szolgáltatásra épített rendszer, ahol a keresési szándék, az ajánlat, a hirdetés és a leadmérés egy láncot alkot.', href: '/esettanulmanyok/furatmester-digitalis-ugyfelszerzes/', tags: ['landing', 'Ads', 'GA4/GTM'], code: '03' },
@@ -18,7 +19,7 @@ const structuredData = { '@context': 'https://schema.org', '@type': 'CollectionP
 
 <BaseLayout
   title="Esettanulmányok – valós szolgáltatói projektek | Levente Studio"
-  description="Klímatisztítás, klímaszerelés, faláttörés és helyi szolgáltatás: valós saját projektek, amelyeken weboldalt, ügyfélutat, SEO-t és mérést építünk és tesztelünk."
+  description="LakásPipa, KlímaTiszták, Klíma18ker, FuratMester és Bundavarázs: saját projektek arculattal, weboldallal, ügyfélúttal és méréssel."
   canonical="/esettanulmanyok/"
   structuredData={structuredData}
 >
@@ -35,7 +36,7 @@ const structuredData = { '@context': 'https://schema.org', '@type': 'CollectionP
       primaryLabel="Projektek megnyitása"
       secondaryHref="/kapcsolat/#diagnosztika"
       secondaryLabel="Ajánlatot kérek"
-      meta={['4 saját projekt', 'Web + UX', 'SEO + mérés', 'Folyamatos fejlesztés']}
+      meta={['5 saját projekt', 'Arculat + web', 'SEO + mérés', 'Folyamatos fejlesztés']}
     />
 
     <section id="projektek" class="hightech-section bg-graphite-900 text-white relative overflow-hidden">
@@ -43,8 +44,9 @@ const structuredData = { '@context': 'https://schema.org', '@type': 'CollectionP
       <div class="hightech-container relative">
         <div class="grid lg:grid-cols-12 gap-5 md:gap-6">
           {projects.map((project, index) => (
-            <article class:list={['tech-card-dark group overflow-hidden', index === 0 ? 'lg:col-span-7' : 'lg:col-span-5']}>
+            <article class:list={['tech-card-dark group overflow-hidden', index === 0 ? 'lg:col-span-12' : 'lg:col-span-6']}>
               <a href={project.href} class="block h-full p-6 sm:p-7 md:p-8 lg:p-9">
+                {'image' in project && <img src={project.image} alt="LakásPipa – az új lakásszervizmárka arculata" width="1702" height="630" loading="lazy" class="mb-8 w-full" />}
                 <div class="flex items-start justify-between gap-5 mb-10 sm:mb-14">
                   <div class="text-[10px] uppercase tracking-[0.2em] text-white/50">SYS/{project.code}</div>
                   <div class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.14em] text-white/60"><span class="w-2 h-2 rounded-full bg-signal-400 shadow-[0_0_18px_rgba(216,255,120,.55)]"></span>{project.category}</div>
