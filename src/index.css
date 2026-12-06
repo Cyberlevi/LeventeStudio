@@ -540,6 +540,43 @@
   }
 }
 
+@media (max-width: 639px) {
+  .award-hero__case-top {
+    position: relative;
+    inset: auto;
+    padding: 1rem;
+    font-size: .75rem;
+  }
+
+  .award-hero__case-card > img {
+    aspect-ratio: 1.75;
+    transform: none;
+  }
+
+  .award-hero__case-caption {
+    position: relative;
+    inset: auto;
+    display: block;
+    padding: 1rem;
+    border-top: 1px solid rgba(244,240,232,.12);
+    background: var(--ls-graphite);
+  }
+
+  .award-hero__case-caption > div {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    backdrop-filter: none;
+  }
+
+  .award-hero__case-shade,
+  .award-hero__case-scan,
+  .award-hero__case-code {
+    display: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .award-hero__case-card,
   .award-hero__case-scan {

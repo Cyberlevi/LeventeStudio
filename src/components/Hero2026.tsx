@@ -51,8 +51,8 @@ export default function Hero2026() {
                 className="aspect-[4/3] w-full bg-[#f7f6f1] object-contain object-center transition-transform duration-700 group-hover:scale-[1.018] motion-reduce:transform-none motion-reduce:transition-none"
               />
               <div className="award-hero__case-scan" aria-hidden="true" />
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-black/10" aria-hidden="true" />
-              <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4 sm:bottom-5 sm:left-5 sm:right-5">
+              <div className="award-hero__case-shade pointer-events-none absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-black/10" aria-hidden="true" />
+              <div className="award-hero__case-caption absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4 sm:bottom-5 sm:left-5 sm:right-5">
                 <div className="rounded-xl border border-white/15 bg-graphite-950/75 px-4 py-3 text-white backdrop-blur-md">
                   <p className="text-[9px] uppercase tracking-[.18em] text-signal-300">LS / CASE 01</p>
                   <p className="mt-1 text-sm font-medium">LakásPipa · a márkától az ajánlatkérésig</p>

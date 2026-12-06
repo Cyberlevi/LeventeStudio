@@ -19,3 +19,9 @@ The existing inquiry endpoint, analytics setup and credentials are unchanged.
 ## Existing showcase preservation
 
 The external screenshot service timed out during validation. Its original fallback would replace genuine tablet/mobile captures with a generic desktop image. The twelve existing production viewport images were therefore preserved in `assets/showcase-responsive/` before the production switch, validated against their exact expected dimensions (1440×930, 834×1194, 390×844), and used by the fallback after aspect-ratio validation. The original last-resort base asset remains available. An offline run of the actual capture script verifies that all twelve saved snapshots are copied byte-for-byte when the remote service fails.
+
+## Mobile review and follow-up
+
+Reviewed the public `leventestudio.app` case study and its collection/homepage entry at 320, 390 and 430 CSS-pixel viewport widths. Original branding, palette, typography, device images and social cards loaded correctly. At 320px the homepage hero caption covered the brand artwork, and the case-study closing heading exceeded its own text column by 4px. Below 640px the hero now places its metadata and caption in normal flow above/below the unobscured image, with the decorative scan/shade/code hidden. The closing case-study heading uses a responsive 2–2.5rem size. Desktop rules are retained. Typecheck, lint and Astro build pass (48 pages, CSP verified).
+
+Publishing note: GitHub's Netlify site and the `leventestudio.app` publication are separate. The custom domain is deployed from the existing Bolt project `https://bolt.new/p/62673665` (Levente Stúdió Expert Website). Sync the reviewed GitHub commit there and use Publish → Update; do not reassign the domain in the separately connected Netlify team.
