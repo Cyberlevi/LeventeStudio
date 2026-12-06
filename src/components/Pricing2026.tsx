@@ -96,7 +96,7 @@ export default function Pricing2026() {
         </div>
 
         <div className="grid border-x border-white/10 md:grid-cols-2 xl:grid-cols-4">
-          {studioOffers.map((offer, index) => {
+          {studioOffers.map((offer) => {
             const meta = offerMeta[offer.id];
             const featured = offer.id === 'GROW';
 
